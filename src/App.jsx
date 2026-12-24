@@ -5,7 +5,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 const ClayPhone = lazy(() => import('./ClayPhone.jsx'))
 gsap.registerPlugin(ScrollTrigger)
 
-const WA = 'https://wa.me/5567993467777?text=' + encodeURIComponent('Oi Murilo! Vi seu site e quero saber mais sobre um site para o meu negócio.')
+const WA = 'https://wa.me/5567993467777?text=' + encodeURIComponent('Oi Murilo! Vi seu site e quero um orçamento para um site para o meu negócio.')
 const IG = 'https://instagram.com/murilo.web3'
 
 const WaIcon = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4ZM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8Zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.3-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.4Z"/></svg>
@@ -13,7 +13,7 @@ const Arrow = () => <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stro
 
 // Busca simulada: o negócio do visitante "não aparece"
 const QUERIES = [
-  { q: 'hamburgueria em Dourados', r: [['Burger do Centro', '4,7 · Delivery · Aberto'], ['Smash House', '4,5 · Retirada · Aberto']] },
+  { q: 'hamburgueria perto de mim', r: [['Burger do Centro', '4,7 · Delivery · Aberto'], ['Smash House', '4,5 · Retirada · Aberto']] },
   { q: 'barbearia perto de mim', r: [['Barbearia Rei', '4,8 · Agenda online'], ['Corte & Cia', '4,6 · Aberto até 20h']] },
   { q: 'loja de roupa feminina', r: [['Boutique Aurora', '4,9 · Catálogo no site'], ['Moda Bella', '4,4 · Entrega local']] },
 ]
@@ -62,12 +62,13 @@ const CHAT = [
   ['in', 'Oi Murilo! Tenho uma lanchonete e queria um site.'],
   ['out', 'Opa! Me conta como funciona aí: o que vocês vendem, horário e se fazem entrega.'],
   ['in', 'Te mandei o cardápio e umas fotos 📎'],
-  ['out', 'Perfeito. Em poucos dias te mando uma prévia pra você abrir no celular e pedir ajustes.'],
+  ['out', 'Perfeito. Em cerca de 2 dias depois do material te mando uma prévia pra você abrir no celular e pedir ajustes.'],
   ['in', 'Ficou top! Só muda o preço do x-bacon.'],
   ['out', 'Feito ✅ Seu site tá no ar. Já pode colocar o link na bio do Instagram.'],
 ]
 
 const FAQ = [
+  ['Você atende a minha cidade?', 'Atendo negócios de todo o Brasil. Tudo acontece online, pelo WhatsApp: você me manda as informações e eu te mostro a prévia no celular.'],
   ['Quanto custa um site?', 'Depende do que o seu negócio precisa, mas normalmente fica entre R$ 400 e R$ 800. Me chama no WhatsApp que eu te passo o valor certinho, sem compromisso.'],
   ['Em quanto tempo fica pronto?', 'Em torno de 2 dias depois que você me manda o material.'],
   ['Eu preciso entender de tecnologia?', 'Não. Você me manda as informações e eu cuido do resto.'],
@@ -111,17 +112,18 @@ export default function App() {
         <nav aria-label="Seções">
           <a href="#servicos">Serviços</a><a href="#exemplos">Exemplos</a><a href="#como">Como funciona</a><a href="#duvidas">Dúvidas</a>
         </nav>
-        <a className="talk" href={WA} target="_blank" rel="noopener"><WaIcon />Conversar</a>
+        <a className="talk" href={WA} target="_blank" rel="noopener"><WaIcon />Pedir orçamento</a>
       </header>
 
       <main id="conteudo">
         <section className="hero">
           <div className="hero-copy">
-            <p className="where rise"><span className="dot" />Dourados/MS · sites para pequenos negócios</p>
+            <p className="where rise"><span className="dot" />Todo o Brasil · sites para pequenos negócios</p>
             <h1 className="rise">Seu negócio <em>existe</em> na internet?</h1>
+            <p className="offer rise"><b>R$ 400 a R$ 800</b><span>Pronto em cerca de 2 dias depois que você manda o material</span></p>
             <div className="rise"><Search /></div>
             <a className="big-cta rise" href={WA} target="_blank" rel="noopener">
-              <span>Quero aparecer nessa busca</span><Arrow />
+              <span>Pedir orçamento no WhatsApp</span><Arrow />
             </a>
           </div>
           <div className="hero-art">
@@ -198,7 +200,7 @@ export default function App() {
             <img src="assets/avatar.jpg" alt="Avatar de massinha do Murilo" loading="lazy" width="640" height="640" />
             <div>
               <h2>Prazer, <em>Murilo</em></h2>
-              <p>Sou de Dourados/MS e crio sites para os negócios daqui: restaurantes, lanchonetes, lojas e prestadores de serviço. Uso inteligência artificial pra trabalhar rápido, mas cada site é pensado pro seu negócio, com atendimento direto comigo do começo ao fim.</p>
+              <p>Sou de Dourados/MS e crio sites para negócios de todo o Brasil: restaurantes, lanchonetes, lojas e prestadores de serviço. O atendimento é online, direto comigo pelo WhatsApp. Uso inteligência artificial pra trabalhar rápido, mas cada site é pensado pro seu negócio, com atendimento direto comigo do começo ao fim.</p>
               <p>Meu objetivo é simples: fazer o cliente te achar, ver o que você vende e te chamar.</p>
               <a className="ig" href={IG} target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
@@ -218,13 +220,13 @@ export default function App() {
         <section className="band final">
           <div className="wrap">
             <h2>Bora colocar seu negócio <em>no mapa?</em></h2>
-            <a className="big-cta light" href={WA} target="_blank" rel="noopener"><span>Chamar no WhatsApp</span><Arrow /></a>
+            <a className="big-cta light" href={WA} target="_blank" rel="noopener"><span>Pedir orçamento no WhatsApp</span><Arrow /></a>
           </div>
         </section>
       </main>
 
       <footer>
-        <span>murilo.web · Sites para negócios de Dourados/MS</span>
+        <span>murilo.web · Sites para negócios de todo o Brasil</span>
         <span>WhatsApp (67) 99346-7777 · <a href={IG} target="_blank" rel="noopener">@murilo.web3</a></span>
       </footer>
 

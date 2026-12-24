@@ -35,8 +35,9 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--or2);outline-offse
 .hero{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:24px;align-items:center;padding:clamp(28px,5vw,64px) max(5vw,16px) clamp(48px,6vw,80px);max-width:1320px;margin:0 auto;min-height:calc(100svh - 68px)}
 .hero::before{content:"";position:absolute;inset:0 -50vw;background:var(--dots),radial-gradient(45% 60% at 75% 50%,rgba(255,107,26,.32),transparent 70%);z-index:-1}
 .where{display:inline-flex;align-items:center;gap:10px;color:var(--mute);font-size:15px;font-weight:500}
+.offer{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;max-width:520px;margin:0 0 18px;padding:12px 16px;border:1px solid rgba(255,255,255,.14);border-radius:16px;background:rgba(255,255,255,.05);color:var(--mute);font-size:15px;line-height:1.35}.offer b{color:var(--ink);font-size:19px;white-space:nowrap}
 .dot{width:9px;height:9px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 4px rgba(37,211,102,.18)}
-.hero h1{font-size:clamp(46px,7.4vw,96px);margin:16px 0 28px;font-weight:900;letter-spacing:-.045em;line-height:.96}
+.hero h1{font-size:clamp(46px,7.4vw,96px);margin:16px 0 20px;font-weight:900;letter-spacing:-.045em;line-height:.96}
 .hero h1 em{font-size:1.08em;letter-spacing:-.02em}
 .hero-art{position:relative;height:min(78vh,640px)}
 .clay3d{position:absolute;inset:0}
