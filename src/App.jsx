@@ -56,6 +56,7 @@ const DEMOS = [
   { h: 'demos/hamburgueria/index.html', n: 'Brasa Burger', k: 'Hamburgueria', d: 'Cardápio com fotos e pedido pronto no WhatsApp.', c: ['#d9431a', '#f6ecdc', '#fff'], it: [['Smash duplo', 'R$ 32'], ['Bacon cheddar', 'R$ 36'], ['Batata rústica', 'R$ 18']], b: 'Pedir no WhatsApp' },
   { h: 'demos/barbearia/index.html', n: 'Navalha', k: 'Barbearia', d: 'Serviços, preços e horário marcado em dois toques.', c: ['#141414', '#e9e2d6', '#e8c27a'], it: [['Corte', 'R$ 40'], ['Barba', 'R$ 30'], ['Corte + barba', 'R$ 60']], b: 'Agendar horário' },
   { h: 'demos/loja/index.html', n: 'Flor de Lis', k: 'Loja de roupas', d: 'Catálogo por categoria e compra direto com a vendedora.', c: ['#2f5d50', '#fbf0ee', '#fff'], it: [['Vestido midi', 'R$ 149'], ['Blusa de linho', 'R$ 89'], ['Calça pantalona', 'R$ 129']], b: 'Comprar pelo WhatsApp' },
+  { h: 'demos/confeitaria/index.html', n: 'Sua\nConfeitaria', k: 'Confeitaria', d: 'Bolo à escolha, total na hora e encomenda pronta no WhatsApp.', c: ['#f0527a', '#fff6e6', '#3b1e16'], it: [['1 kg, 10 fatias', 'R$ 60'], ['2 kg, 20 fatias', 'R$ 120'], ['3 kg, 30 fatias', 'R$ 180']], b: 'Encomendar bolo' },
 ]
 
 const CHAT = [
@@ -154,7 +155,7 @@ export default function App() {
         <section className="band port" id="exemplos">
           <div className="wrap">
             <div className="port-head">
-              <h2>Três negócios, <em>três</em> caras diferentes</h2>
+              <h2>Quatro negócios, <em>quatro</em> caras diferentes</h2>
               <p className="lead">Cada site é feito pro jeito do negócio. Esses são exemplos de demonstração: toque e navegue como se fosse cliente.</p>
             </div>
             <div className="demos" data-reveal>
