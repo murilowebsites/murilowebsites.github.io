@@ -69,7 +69,7 @@ const CHAT = [
 
 const FAQ = [
   ['Você atende a minha cidade?', 'Atendo negócios de todo o Brasil. Tudo acontece online, pelo WhatsApp: você me manda as informações e eu te mostro a prévia no celular.'],
-  ['Quanto custa um site?', 'Depende do que o seu negócio precisa, mas normalmente fica entre R$ 400 e R$ 800. Me chama no WhatsApp que eu te passo o valor certinho, sem compromisso.'],
+  ['Quanto custa um site?', 'Depende do que o seu negócio precisa, mas normalmente fica entre R$ 100 e R$ 300. Me chama no WhatsApp que eu te passo o valor certinho, sem compromisso.'],
   ['Em quanto tempo fica pronto?', 'Em torno de 2 dias depois que você me manda o material.'],
   ['Eu preciso entender de tecnologia?', 'Não. Você me manda as informações e eu cuido do resto.'],
   ['Já tenho Instagram. Por que ter um site?', 'O Instagram é o seu dia a dia. O site organiza tudo num lugar só: cardápio, preços, endereço e botão de pedido, e ainda aparece no Google quando alguém procura pelo que você vende. Hoje quase todo mundo pesquisa no celular antes de sair de casa, e quem não está na internet acaba ficando pra trás.'],
@@ -120,7 +120,7 @@ export default function App() {
           <div className="hero-copy">
             <p className="where rise"><span className="dot" />Todo o Brasil · sites para pequenos negócios</p>
             <h1 className="rise">Seu negócio <em>existe</em> na internet?</h1>
-            <p className="offer rise"><b>R$ 400 a R$ 800</b><span>Pronto em cerca de 2 dias depois que você manda o material</span></p>
+            <p className="offer rise"><b>R$ 100 a R$ 300</b><span>Pronto em cerca de 2 dias depois que você manda o material</span></p>
             <div className="rise"><Search /></div>
             <a className="big-cta rise" href={WA} target="_blank" rel="noopener">
               <span>Pedir orçamento no WhatsApp</span><Arrow />
